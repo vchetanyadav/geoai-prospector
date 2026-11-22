@@ -1,0 +1,132 @@
+{
+  "spatial_cv": {
+    "roc_auc": 0.9342853280705075,
+    "pr_auc": 0.40829036235391664,
+    "base_rate": 0.004038880960715151,
+    "n_pos": 150,
+    "n_neg": 36989,
+    "n_features": 19,
+    "buffer_m": 2500.0
+  },
+  "spatial_cv_nobuffer": {
+    "roc_auc": 0.935890309731722,
+    "pr_auc": 0.49658142145302375,
+    "base_rate": 0.004038880960715151,
+    "n_pos": 150,
+    "n_neg": 36989,
+    "n_features": 19,
+    "buffer_m": 0.0
+  },
+  "random_cv": {
+    "roc_auc": 0.9997992195878054,
+    "pr_auc": 0.9617999063099854,
+    "base_rate": 0.004038880960715151,
+    "n_pos": 150,
+    "n_neg": 36989,
+    "n_features": 19,
+    "buffer_m": 0.0
+  },
+  "ablation": {
+    "geophysics_only": {
+      "roc_auc": 0.788231185848045,
+      "pr_auc": 0.0203605999448246,
+      "base_rate": 0.004038880960715151,
+      "n_pos": 150,
+      "n_neg": 36989,
+      "n_features": 6,
+      "buffer_m": 2500.0
+    },
+    "structure_only": {
+      "roc_auc": 0.7871724927230619,
+      "pr_auc": 0.02204813957782242,
+      "base_rate": 0.004038880960715151,
+      "n_pos": 150,
+      "n_neg": 36989,
+      "n_features": 8,
+      "buffer_m": 2500.0
+    },
+    "geochem_only": {
+      "roc_auc": 0.8674293258356087,
+      "pr_auc": 0.3321759746730196,
+      "base_rate": 0.004038880960715151,
+      "n_pos": 150,
+      "n_neg": 36989,
+      "n_features": 5,
+      "buffer_m": 2500.0
+    },
+    "fused_all": {
+      "roc_auc": 0.9342853280705075,
+      "pr_auc": 0.40829036235391664,
+      "base_rate": 0.004038880960715151,
+      "n_pos": 150,
+      "n_neg": 36989,
+      "n_features": 19,
+      "buffer_m": 2500.0
+    }
+  },
+  "capture": {
+    "deposits_in_top_5pct_area": 0.8333333333333334,
+    "deposits_in_top_10pct_area": 0.9,
+    "deposits_in_top_20pct_area": 0.9333333333333333
+  },
+  "uncertainty": {
+    "mean_cv_std": 10.282812118530273,
+    "p95_cv_std": 20.918743133544922,
+    "note": "per-pixel std of area-percentile rank across the spatial-CV fold models, in percentile points (0-100)"
+  },
+  "features": [
+    "mag_rtp",
+    "mag_tilt",
+    "mag_hgm",
+    "grav",
+    "grav_hgm",
+    "grav_1vd",
+    "dist_deep_fault_m",
+    "dist_mapped_fault_m",
+    "dist_shallow_lineament_m",
+    "structural_complexity",
+    "cnn_pc1",
+    "cnn_pc2",
+    "cnn_pc3",
+    "cnn_recon_error",
+    "geochem_anomaly_score",
+    "geochem_target_anomaly",
+    "geochem_Cu_pivot",
+    "geochem_Au_pivot",
+    "geochem_Bi_pivot"
+  ],
+  "structure_recovery": {
+    "deep_lineament_precision": 0.9841269841269841,
+    "deep_fault_recall": 0.8212192262602579,
+    "tolerance_m": 1500.0
+  },
+  "data_source": "synthetic",
+  "runtime_s": 22.1,
+  "cnn_loss": [
+    0.319686,
+    0.106876,
+    0.085388,
+    0.072361,
+    0.065391,
+    0.060828,
+    0.05669,
+    0.052653,
+    0.049567,
+    0.047468,
+    0.045725,
+    0.043674,
+    0.04074,
+    0.03581,
+    0.030969,
+    0.026743,
+    0.019002,
+    0.011318,
+    0.007566,
+    0.005599,
+    0.004358,
+    0.003753,
+    0.003152,
+    0.002725,
+    0.002992
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "prospectivity_pct": {
+    "png": "prospectivity_pct.png",
+    "bounds": [
+      [
+        -20.075689028230457,
+        135.19022131936285
+      ],
+      [
+        -19.169726869541787,
+        136.14728903572114
+      ]
+    ],
+    "label": "AI prospectivity (percentile)",
+    "cmap": "inferno",
+    "vmin": 0.00013593271432910115,
+    "vmax": 0.9996669292449951
+  },
+  "prospectivity_std": {
+    "png": "prospectivity_std.png",
+    "bounds": [
+      [
+        -20.075689028230457,
+        135.19022131936285
+      ],
+      [
+        -19.169726869541787,
+        136.14728903572114
+      ]
+    ],
+    "label": "Model uncertainty (rank spread, pct points)",
+    "cmap": "magma",
+    "vmin": 1.0184179496765138,
+    "vmax": 22.71680686950684
+  },
+  "mag_rtp": {
+    "png": "mag_rtp.png",
+    "bounds": [
+      [
+        -20.075689028230457,
+        135.19022131936285
+      ],
+      [
+        -19.169726869541787,
+        136.14728903572114
+      ]
+    ],
+    "label": "Magnetic RTP",
+    "cmap": "turbo",
+    "vmin": -1062.379521484375,
+    "vmax": 2435.93517578125
+  },
+  "mag_tilt": {
+    "png": "mag_tilt.png",
+    "bounds": [
+      [
+        -20.075689028230457,
+        135.19022131936285
+      ],
+      [
+        -19.169726869541787,
+        136.14728903572114
+      ]
+    ],
+    "label": "Magnetic tilt derivative",
+    "cmap": "RdBu_r",
+    "vmin": -1.4433633041381837,
+    "vmax": 1.442394700050354
+  },
+  "grav": {
+    "png": "grav.png",
+    "bounds": [
+      [
+        -20.075689028230457,
+        135.19022131936285
+      ],
+      [
+        -19.169726869541787,
+        136.14728903572114
+      ]
+    ],
+    "label": "Bouguer gravity",
+    "cmap": "viridis",
+    "vmin": -24.250646438598633,
+    "vmax": 28.75779823303223
+  },
+  "grav_hgm": {
+    "png": "grav_hgm.png",
+    "bounds": [
+      [
+        -20.075689028230457,
+        135.19022131936285
+      ],
+      [
+        -19.169726869541787,
+        136.14728903572114
+      ]
+    ],
+    "label": "Gravity horizontal gradient",
+    "cmap": "magma",
+    "vmin": 4.650018498068675e-05,
+    "vmax": 0.004764793217182159
+  },
+  "structural_complexity": {
+    "png": "structural_complexity.png",
+    "bounds": [
+      [
+        -20.075689028230457,
+        135.19022131936285
+      ],
+      [
+        -19.169726869541787,
+        136.14728903572114
+      ]
+    ],
+    "label": "Lineament intersection index",
+    "cmap": "cividis",
+    "vmin": 0.0,
+    "vmax": 0.15130485355854048
+  },
+  "cnn_recon_error": {
+    "png": "cnn_recon_error.png",
+    "bounds": [
+      [
+        -20.075689028230457,
+        135.19022131936285
+      ],
+      [
+        -19.169726869541787,
+        136.14728903572114
+      ]
+    ],
+    "label": "CNN reconstruction error",
+    "cmap": "plasma",
+    "vmin": 8.101530343992635e-05,
+    "vmax": 0.007252351082861424
+  },
+  "geochem_target_anomaly": {
+    "png": "geochem_target_anomaly.png",
+    "bounds": [
+      [
+        -20.075689028230457,
+        135.19022131936285
+      ],
+      [
+        -19.169726869541787,
+        136.14728903572114
+      ]
+    ],
+    "label": "Cu-Au-Bi geochem anomaly",
+    "cmap": "YlOrRd",
+    "vmin": 0.04226479306817055,
+    "vmax": 0.5998506307601926
+  },
+  "lineament_deep": {
+    "png": "lineament_deep.png",
+    "bounds": [
+      [
+        -20.075689028230457,
+        135.19022131936285
+      ],
+      [
+        -19.169726869541787,
+        136.14728903572114
+      ]
+    ],
+    "label": "Deep gravity lineaments (CV)"
+  },
+  "lineament_shallow": {
+    "png": "lineament_shallow.png",
+    "bounds": [
+      [
+        -20.075689028230457,
+        135.19022131936285
+      ],
+      [
+        -19.169726869541787,
+        136.14728903572114
+      ]
+    ],
+    "label": "Magnetic lineaments (CV)"
+  }
+}
