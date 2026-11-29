@@ -13,8 +13,8 @@
     ],
     "label": "AI prospectivity (percentile)",
     "cmap": "inferno",
-    "vmin": 0.00013593271432910115,
-    "vmax": 0.9996669292449951
+    "vmin": 0.00022318935953080654,
+    "vmax": 0.9997908473014832
   },
   "prospectivity_std": {
     "png": "prospectivity_std.png",
@@ -30,8 +30,8 @@
     ],
     "label": "Model uncertainty (rank spread, pct points)",
     "cmap": "magma",
-    "vmin": 1.0184179496765138,
-    "vmax": 22.71680686950684
+    "vmin": 0.9732358074188233,
+    "vmax": 21.692005996704104
   },
   "mag_rtp": {
     "png": "mag_rtp.png",
@@ -132,8 +132,8 @@
     ],
     "label": "CNN reconstruction error",
     "cmap": "plasma",
-    "vmin": 8.101530343992635e-05,
-    "vmax": 0.007252351082861424
+    "vmin": 0.00011609784909524024,
+    "vmax": 0.006110070738941435
   },
   "geochem_target_anomaly": {
     "png": "geochem_target_anomaly.png",
