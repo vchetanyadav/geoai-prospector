@@ -10,7 +10,7 @@
   },
   "spatial_cv_nobuffer": {
     "roc_auc": 0.935890309731722,
-    "pr_auc": 0.49658142145302375,
+    "pr_auc": 0.49658142145302364,
     "base_rate": 0.004038880960715151,
     "n_pos": 150,
     "n_neg": 36989,
@@ -37,8 +37,8 @@
       "buffer_m": 2500.0
     },
     "structure_only": {
-      "roc_auc": 0.7871724927230619,
-      "pr_auc": 0.02204813957782242,
+      "roc_auc": 0.7871719520217723,
+      "pr_auc": 0.022048134747402436,
       "base_rate": 0.004038880960715151,
       "n_pos": 150,
       "n_neg": 36989,
@@ -70,7 +70,7 @@
     "deposits_in_top_20pct_area": 0.9333333333333333
   },
   "uncertainty": {
-    "mean_cv_std": 10.282812118530273,
+    "mean_cv_std": 10.28281307220459,
     "p95_cv_std": 20.918743133544922,
     "note": "per-pixel std of area-percentile rank across the spatial-CV fold models, in percentile points (0-100)"
   },
@@ -101,7 +101,7 @@
     "tolerance_m": 1500.0
   },
   "data_source": "synthetic",
-  "runtime_s": 21.4,
+  "runtime_s": 30.6,
   "cnn_loss": [
     0.319686,
     0.106876,

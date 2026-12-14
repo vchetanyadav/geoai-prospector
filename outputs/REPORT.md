@@ -1,6 +1,6 @@
 # GeoAI-Prospector - run report
 
-*Generated 2026-12-06 22:47 UTC | region: East Tennant, Northern Territory | data source: synthetic | grid EPSG:7853 @ 500 m*
+*Generated 2026-12-14 06:28 UTC | region: East Tennant, Northern Territory | data source: synthetic | grid EPSG:7853 @ 500 m*
 
 ## Model performance
 
